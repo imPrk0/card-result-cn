@@ -1,0 +1,33 @@
+html {
+    background: #EEEEEE;
+}
+
+body {
+    background: #FFFFFF;
+    color: #333333;
+    font-family: '微软雅黑', 'Microsoft YaHei', sans-serif;
+    margin: 2em auto;
+    padding: 1em 2em;
+    max-width: 700px;
+    -webkit-box-shadow: 10px 10px 10px rgba(0, 0, 0, .13);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, .13);
+    opacity: .8;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 25px 0 20px;
+    word-wrap: break-word;
+}
+
+a {
+    color: #21759B;
+    text-decoration: none;
+    margin-top: -10px;
+    cursor: pointer;
+
+    &:hover {
+        color: #D54E21;
+    }
+}
